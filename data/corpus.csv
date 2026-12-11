@@ -1,0 +1,5 @@
+id,sentence,expected,error_type,english
+1,Nwoke hụrụ nwaanyị.,valid,,The man saw the woman.
+2,Ọ riri nri.,valid,,He/she ate food.
+3,Ha gara ahịa.,valid,,They went to the market.
+4,Nwoke hụrụ nwanyi.,invalid,lexical,(misspelling of nwaanyị)
